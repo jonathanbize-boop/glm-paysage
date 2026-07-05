@@ -1,0 +1,29 @@
+# GLM Paysage — robots.txt
+# TODO : remplacer glm-paysage.fr par votre vrai nom de domaine
+
+User-agent: *
+Allow: /
+
+# Robots des moteurs de recherche IA — accès autorisé
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.glm-paysage.fr/sitemap.xml
